@@ -30,7 +30,7 @@ An AI-powered chatbot that provides:
 ### 1. Intelligent Chat Interface
 - Natural language conversations in multiple Indian languages
 - Context-aware responses based on farmer's location and crops
-- Powered by Amazon Bedrock Agent with Claude 3 Haiku
+- Powered by Amazon Bedrock
 
 ### 2. Crop Health Analysis
 - Upload crop images for disease/pest detection
